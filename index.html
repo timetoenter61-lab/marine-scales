@@ -58,7 +58,7 @@
 
 		.hero-content { max-width: 720px; }
 		.eyebrow { margin: 0 0 1rem; color: #f4a06d; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
-		h1 { max-width: 680px; margin: 0 0 1.25rem; font: 800 clamp(3.4rem, 8vw, 7.8rem)/0.88 Barlow Condensed, sans-serif; letter-spacing: 0; text-transform: uppercase; }
+		h1 { max-width: 680px; margin: 0 0 1.25rem; font: 800 clamp(1.7rem, 4vw, 3.9rem)/0.88 Barlow Condensed, sans-serif; letter-spacing: 0; text-transform: uppercase; }
 		.hero p { max-width: 560px; margin: 0 0 2rem; color: #e2eceb; font-size: clamp(1rem, 2vw, 1.2rem); line-height: 1.7; }
 		.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
 		.button { display: inline-block; padding: 0.95rem 1.3rem; font-weight: 700; text-decoration: none; transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease; }
@@ -68,19 +68,17 @@
 		.button-secondary:hover { border-color: rgba(255,255,255,0.9); }
 		.button:hover { transform: translateY(-2px); }
 
-		.quick-links { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1100px; margin: -2.5rem auto 0; position: relative; z-index: 1; padding: 0 1.25rem 4rem; }
-		.quick-link { min-height: 170px; padding: 1.5rem; background: white; border-top: 4px solid var(--rust); text-decoration: none; box-shadow: 0 10px 30px rgba(11,36,51,0.12); transition: transform 0.2s ease, box-shadow 0.2s ease; }
-		.quick-link:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(11,36,51,0.16); }
-		.quick-link + .quick-link { border-left: 1px solid var(--line); }
-		.quick-link strong { display: block; margin-bottom: 0.55rem; color: var(--navy); font: 700 1.55rem/1 Barlow Condensed, sans-serif; text-transform: uppercase; }
-		.quick-link p { margin: 0; color: #58686c; font-size: 0.9rem; line-height: 1.55; }
+		.about-section { max-width: 1100px; margin: 4rem auto; padding: 3rem clamp(1.25rem, 8vw, 4rem); }
+		.about-section h2 { margin: 0 0 1.5rem; color: var(--navy); font: 700 2.2rem/1 Barlow Condensed, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; }
+		.about-section p { margin: 0 0 1.5rem; color: #58686c; font-size: 1.1rem; line-height: 1.8; font-weight: 600; }
+		.about-section p:last-child { margin-bottom: 0; }
 		footer { padding: 2rem 1.25rem; background: var(--navy); color: #cfdddc; text-align: center; font-size: 0.85rem; }
 
 		@media (max-width: 700px) {
 			header { position: relative; align-items: flex-start; flex-direction: column; background: var(--navy); }
 			nav { justify-content: flex-start; gap: 0.8rem 1rem; }
 			.hero { min-height: 680px; padding-top: 5rem; background-position: 62% center; }
-			h1 { font-size: clamp(3.5rem, 18vw, 5.5rem); }
+			h1 { font-size: clamp(1.75rem, 9vw, 2.75rem); }
 			.quick-links { grid-template-columns: 1fr; margin-top: 0; padding-top: 1.25rem; }
 			.quick-link + .quick-link { border-left: 0; border-top: 1px solid var(--line); }
 		}
@@ -100,7 +98,8 @@
 		<section class="hero">
 			<div class="hero-content">
 				<p class="eyebrow">Marine scale systems · Australia wide</p>
-				<h1>Marine Scale Solutions and Support</h1>
+				<h1>Marine Scale Sales:</h1>
+				<h2>Catch Tablet free software for users: please inquire for access</h2>
 				<p>Refurbished, new, and second-hand marine scales, along with calibration and practical field service for working fleets, wharves, and heavy industry. We also have a newly developed indicator and scale planned for release in January. Please inquire for more information.</p>
 				<div class="actions">
 					<a class="button button-primary" href="inquire.html">Start an Inquiry</a>
@@ -109,19 +108,15 @@
 			</div>
 		</section>
 
-		<section class="quick-links" aria-label="Explore KMC Marine Scales">
-			<a class="quick-link" href="catalogue.html">
-				<strong>Equipment Catalogue</strong>
-				<p>Load cells, indicators, remote displays, and weighing infrastructure.</p>
-			</a>
-			<a class="quick-link" href="inquire.html">
-				<strong>Service Dispatch</strong>
-				<p>Request calibration, inspection, maintenance, or urgent support.</p>
-			</a>
-			<a class="quick-link" href="inquire.html">
-				<strong>Engineering Enquiries</strong>
-				<p>Send project scope, dimensions, and technical requirements.</p>
-			</a>
+		<section class="about-section" aria-label="About KMC Marine Scales">
+			<h2>What we do: AND HOW WE DO IT: HOW MUCH DOES IT COST</h2>
+			<p>MARINE SCALES AUSTRALIA is a small business in North Brisbane and we have only recently opened. Our objective number one is to make some money and while doing that supply a market that is preyed upon by a Multinational who has forgotten the meaning of service and respect for the client.</p>
+			<p>We have our own Scale Maker, a trade that was lost in the industry over the years. Scale makers made scales; now that's not the case anymore. This trade is OLD SCHOOL and requires the knowledge and expertise to build working scale systems for custom applications - we build our own base works and custom bins to suit the specific needs of our clients. Our Scale Maker has spent 12 years on decks of prawn fishing boats around the country and overseas. He's one of the crew.</p>
+			<p>We harvest MAREL scale indicators from around the world through a supply chain of trusted partners and put them to work for our clients in creations that are tailored to their specific operational needs and environments.</p>
+			<p>Our approach ensures that every scale system we deliver is not only accurate and reliable but also optimized for the unique challenges of marine and heavy industry environments. We pride ourselves on hands-on support and practical solutions that keep our clients' operations running smoothly.</p>
+			<p>In summary, MARINE SCALES AUSTRALIA combines traditional craftsmanship, innovative use of high-quality components, and a client-focused approach to provide marine scale solutions that truly meet the demands of the industry.</p>
+			<p>We offer 12 months warranty on all our scale systems, ensuring peace of mind and reliable performance for our clients. Only the scale indicator is refurbished; everything else is created in our workshop from 316 stainless steel and TIG welded to withstand the ocean environment.</p>
+			<p>As for cost, a marine scale from us with a totally new bottom end, refurbished indicator and custom-built base will run out at approx $5500.00 AUD + GST. It would take 4 weeks to make and supply and the base would measure 300x350x100 in 2mm 316 stainless steel.</p>
 		</section>
 	</main>
 
